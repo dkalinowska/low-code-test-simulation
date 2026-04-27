@@ -1,0 +1,12 @@
+[submodule "test-automation-demo"]
+	path = test-automation-demo
+	url = https://github.com/dkalinowska/test-automation-demo
+[submodule "selenide-demo-tests"]
+	path = selenide-demo-tests
+	url = https://github.com/dkalinowska/selenide-demo-tests
+[submodule "playwright-demo"]
+	path = playwright-demo
+	url = https://github.com/dkalinowska/playwright-demo
+[submodule "selenide-demo"]
+	path = selenide-demo
+	url = https://github.com/dkalinowska/selenide-demo
